@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-11-30T23:26:00Z",
+ "scraped_at": "2026-12-02T08:01:34Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
   "chicken",
@@ -417,7 +417,7 @@
    "price": 13.5,
    "price_unit": "lb",
    "avg_weight_lb": 1.25,
-   "in_stock": true,
+   "in_stock": false,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/96abd8d0-69d5-4ce2-833e-c6d36aa847f6.png",
    "url": "https://parkviewfamilyfarm.com/store/product/pork-spare-ribs"
   },
@@ -549,7 +549,7 @@
    "price": 8.0,
    "price_unit": "each",
    "avg_weight_lb": null,
-   "in_stock": true,
+   "in_stock": false,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/d9a75b5b-0b8c-4024-83fb-05f65f9e1b8b.png",
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-eggs"
   },
