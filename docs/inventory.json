@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-02T08:01:34Z",
+ "scraped_at": "2026-12-03T12:39:15Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
   "chicken",
@@ -432,6 +432,18 @@
    "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/08f2666f-1281-47fb-8d01-1c1d5bb61213.jpg",
    "url": "https://parkviewfamilyfarm.com/store/product/uncured-pork-hot-dogs"
+  },
+  {
+   "slug": "whole-smoked-ham",
+   "name": "Whole Smoked Ham",
+   "description": "About 10 lb. Feeds 7 to 10, with leftovers.",
+   "category": "pork",
+   "price": 14.0,
+   "price_unit": "lb",
+   "avg_weight_lb": 10.0,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/6160c169-8f77-4005-a358-18eec9f91ca6.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/whole-smoked-ham"
   },
   {
    "slug": "bone-in-turkey-breast",
