@@ -991,7 +991,7 @@ async function init() {
   restore();
   const query = new URLSearchParams(location.search);
   const hash = new URLSearchParams(location.hash.slice(1));
-  const route = [query.get("zone"), hash.get("zone")].find(zone => zone === "buffalo" || zone === "rochester");
+  const route = [query.get("zone"), hash.get("zone")].find(zone => ZONES.includes(zone));
   if (route) { state.zone = route; persist(); }
   const resp = await fetch(APP_BASE + "inventory.json", { cache: "no-cache" });
   const data = await resp.json();
