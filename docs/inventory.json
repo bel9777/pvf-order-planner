@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-06T18:44:50Z",
+ "scraped_at": "2026-12-07T23:51:08Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
   "chicken",
@@ -11,21 +11,6 @@
  ],
  "products": [
   {
-   "slug": "8-bird-chicken-bundle",
-   "name": "8-Bird Chicken Bundle",
-   "description": "8-bird bundle",
-   "category": "chicken",
-   "price": 7.02,
-   "price_unit": "lb",
-   "avg_weight_lb": 32.0,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/ddfa6626-fb85-4a32-a96d-883ed3140c1f.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/8-bird-chicken-bundle",
-   "also_in": [
-    "freezer-bundles"
-   ]
-  },
-  {
    "slug": "chicken-whole-bird",
    "name": "Chicken - Whole Bird",
    "description": "Roast once, eat well for several family meals.",
@@ -36,6 +21,30 @@
    "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/b4264d7a-8a48-4812-acaf-ea15d6fd733d.png",
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-whole-bird"
+  },
+  {
+   "slug": "chicken-spatchcocked",
+   "name": "Chicken Spatchcocked",
+   "description": "Whole-bird flavor with faster, more even roasting.",
+   "category": "chicken",
+   "price": 7.75,
+   "price_unit": "lb",
+   "avg_weight_lb": 4.0,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/c1237102-a129-4ff8-82e2-f61508a3153d.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/chicken-spatchcocked"
+  },
+  {
+   "slug": "chicken-breast-boneless",
+   "name": "Chicken Breast Boneless",
+   "description": "Fast, lean protein for easy weeknight dinners.",
+   "category": "chicken",
+   "price": 13.25,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.5,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/f9ecbb99-c602-440c-a700-a38cc518304f.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/chicken-breast-boneless"
   },
   {
    "slug": "chicken-breast-bone-in",
@@ -50,31 +59,16 @@
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-breast-bone-in"
   },
   {
-   "slug": "chicken-breast-boneless",
-   "name": "Chicken Breast Boneless",
-   "description": "Fast, lean protein for easy weeknight dinners.",
+   "slug": "chicken-thighs",
+   "name": "Chicken Thighs",
+   "description": "Juicy dark meat for sheet-pan dinners and slow braises.",
    "category": "chicken",
-   "price": 13.25,
+   "price": 12.5,
    "price_unit": "lb",
    "avg_weight_lb": 1.5,
-   "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/f9ecbb99-c602-440c-a700-a38cc518304f.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/chicken-breast-boneless"
-  },
-  {
-   "slug": "chicken-cuts-bundle",
-   "name": "Chicken Cuts Bundle",
-   "description": "24-pack bundle",
-   "category": "chicken",
-   "price": 9.44,
-   "price_unit": "lb",
-   "avg_weight_lb": 36.0,
    "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/99b51cf3-00fc-4add-b253-b244ac828d30.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/chicken-cuts-bundle",
-   "also_in": [
-    "freezer-bundles"
-   ]
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/63494930-e9d1-4c80-ad43-2e7b88d5c258.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/chicken-thighs"
   },
   {
    "slug": "chicken-drumsticks",
@@ -101,16 +95,16 @@
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-leg-quarters"
   },
   {
-   "slug": "chicken-spatchcocked",
-   "name": "Chicken Spatchcocked",
-   "description": "Whole-bird flavor with faster, more even roasting.",
+   "slug": "chicken-wings",
+   "name": "Chicken Wings",
+   "description": "A better wing night starts with better chicken.",
    "category": "chicken",
-   "price": 7.75,
+   "price": 10.25,
    "price_unit": "lb",
-   "avg_weight_lb": 4.0,
+   "avg_weight_lb": 1.0,
    "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/c1237102-a129-4ff8-82e2-f61508a3153d.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/chicken-spatchcocked"
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/badda0d2-95fe-4241-86d8-7ba6844f1297.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/chicken-wings"
   },
   {
    "slug": "chicken-stock-bag",
@@ -125,28 +119,46 @@
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-stock-bag"
   },
   {
-   "slug": "chicken-thighs",
-   "name": "Chicken Thighs",
-   "description": "Juicy dark meat for sheet-pan dinners and slow braises.",
+   "slug": "chicken-cuts-bundle",
+   "name": "Chicken Cuts Bundle",
+   "description": "24-pack bundle",
    "category": "chicken",
-   "price": 12.5,
+   "price": 9.44,
    "price_unit": "lb",
-   "avg_weight_lb": 1.5,
+   "avg_weight_lb": 36.0,
    "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/63494930-e9d1-4c80-ad43-2e7b88d5c258.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/chicken-thighs"
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/99b51cf3-00fc-4add-b253-b244ac828d30.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/chicken-cuts-bundle",
+   "also_in": [
+    "freezer-bundles"
+   ]
   },
   {
-   "slug": "chicken-wings",
-   "name": "Chicken Wings",
-   "description": "A better wing night starts with better chicken.",
+   "slug": "8-bird-chicken-bundle",
+   "name": "8-Bird Chicken Bundle",
+   "description": "8-bird bundle",
    "category": "chicken",
-   "price": 10.25,
+   "price": 7.02,
    "price_unit": "lb",
-   "avg_weight_lb": 1.0,
+   "avg_weight_lb": 32.0,
    "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/badda0d2-95fe-4241-86d8-7ba6844f1297.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/chicken-wings"
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/ddfa6626-fb85-4a32-a96d-883ed3140c1f.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/8-bird-chicken-bundle",
+   "also_in": [
+    "freezer-bundles"
+   ]
+  },
+  {
+   "slug": "farmer-s-choice-box",
+   "name": "Farmer's Choice Box",
+   "description": "-",
+   "category": "freezer-bundles",
+   "price": 210.0,
+   "price_unit": "each",
+   "avg_weight_lb": null,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/6cf14918-1b95-4084-9724-8b268b6e6f71.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/farmer-s-choice-box"
   },
   {
    "slug": "ground-pork-bundle",
@@ -206,88 +218,16 @@
    "url": "https://parkviewfamilyfarm.com/store/product/pork-smoked-bacon"
   },
   {
-   "slug": "pork-butt-roast",
-   "name": "Butt Roast",
-   "description": "Slow-cook it for pulled pork, roasts, and leftovers.",
+   "slug": "jowl-bacon",
+   "name": "Jowl Bacon",
+   "description": "Deep, rich bacon flavor for breakfast, beans, and greens.",
    "category": "pork",
-   "price": 12.75,
+   "price": 16.75,
    "price_unit": "lb",
-   "avg_weight_lb": 3.0,
+   "avg_weight_lb": 0.7,
    "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/de1d3da3-00f7-4c14-a40d-edd65c594afe.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/pork-butt-roast"
-  },
-  {
-   "slug": "canadian-bacon",
-   "name": "Canadian Bacon",
-   "description": "Canadian bacon from the same pigs as our traditional bacon. Leaner, for eggs, sandwiches and skillets.",
-   "category": "pork",
-   "price": 18.5,
-   "price_unit": "lb",
-   "avg_weight_lb": 1.0,
-   "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/8bf9a011-826a-4af5-b8bc-bf1c9ab02acc.jpg",
-   "url": "https://parkviewfamilyfarm.com/store/product/canadian-bacon"
-  },
-  {
-   "slug": "chorizo-sausage-links",
-   "name": "Chorizo Sausage (Links)",
-   "description": "Bold sausage links for tacos, breakfast hash, and rice bowls.",
-   "category": "pork",
-   "price": 15.75,
-   "price_unit": "lb",
-   "avg_weight_lb": 1.2,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/e4fab41f-498d-4304-8708-f8da0457b845.webp",
-   "url": "https://parkviewfamilyfarm.com/store/product/chorizo-sausage-links"
-  },
-  {
-   "slug": "fresh-ham-hocks",
-   "name": "Fresh Ham Hocks",
-   "description": "Build deep flavor into beans, soups, greens, and braises.",
-   "category": "pork",
-   "price": 9.75,
-   "price_unit": "lb",
-   "avg_weight_lb": 1.25,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/9bf4260f-e80b-47ff-a3dd-34d9264c726b.jpg",
-   "url": "https://parkviewfamilyfarm.com/store/product/fresh-ham-hocks"
-  },
-  {
-   "slug": "pork-ground",
-   "name": "Ground Pork",
-   "description": "A weeknight staple for meatballs, tacos, sauce, and skillets.",
-   "category": "pork",
-   "price": 12.75,
-   "price_unit": "lb",
-   "avg_weight_lb": 1.0,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/19008437-2365-45e6-ba05-b1c16dd885c7.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/pork-ground"
-  },
-  {
-   "slug": "pork-ham-steak",
-   "name": "Ham Steaks (Smoked)",
-   "description": "A fast smoked-ham dinner without buying a whole ham.",
-   "category": "pork",
-   "price": 16.5,
-   "price_unit": "lb",
-   "avg_weight_lb": 2.0,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/8ca33b3a-501a-4cd2-bf7e-634b27e645b5.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/pork-ham-steak"
-  },
-  {
-   "slug": "pork-italian-sausage-links-hot",
-   "name": "Hot Italian Sausage (Links)",
-   "description": "Spicy links for pasta night, peppers, and the grill.",
-   "category": "pork",
-   "price": 14.25,
-   "price_unit": "lb",
-   "avg_weight_lb": 1.2,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/74222bec-c5f2-41aa-baa9-a05c622ea355.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/pork-italian-sausage-links-hot"
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/aa67ccef-7a88-4d98-bf57-bef1ea769937.webp",
+   "url": "https://parkviewfamilyfarm.com/store/product/jowl-bacon"
   },
   {
    "slug": "irish-bacon",
@@ -302,52 +242,16 @@
    "url": "https://parkviewfamilyfarm.com/store/product/irish-bacon"
   },
   {
-   "slug": "jowl-bacon",
-   "name": "Jowl Bacon",
-   "description": "Deep, rich bacon flavor for breakfast, beans, and greens.",
+   "slug": "canadian-bacon",
+   "name": "Canadian Bacon",
+   "description": "Canadian bacon from the same pigs as our traditional bacon. Leaner, for eggs, sandwiches and skillets.",
    "category": "pork",
-   "price": 16.75,
+   "price": 18.5,
    "price_unit": "lb",
-   "avg_weight_lb": 0.7,
+   "avg_weight_lb": 1.0,
    "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/aa67ccef-7a88-4d98-bf57-bef1ea769937.webp",
-   "url": "https://parkviewfamilyfarm.com/store/product/jowl-bacon"
-  },
-  {
-   "slug": "pork-italian-sausage-links",
-   "name": "Mild Italian Sausage (Links)",
-   "description": "Family-friendly links for pasta, pizza, soup, and grilling.",
-   "category": "pork",
-   "price": 14.25,
-   "price_unit": "lb",
-   "avg_weight_lb": 1.2,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/190c6944-2377-4614-9f81-5be3d92c96a1.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/pork-italian-sausage-links"
-  },
-  {
-   "slug": "pasture-raised-pork-bones",
-   "name": "Pasture-Raised Pork Bones",
-   "description": "For stock, ramen, beans, sauces, and slow-simmered meals.",
-   "category": "pork",
-   "price": 3.25,
-   "price_unit": "lb",
-   "avg_weight_lb": 3.5,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/f43f84d8-57d0-4230-a912-0db7b8c035c9.jpg",
-   "url": "https://parkviewfamilyfarm.com/store/product/pasture-raised-pork-bones"
-  },
-  {
-   "slug": "pork-belly-sliced",
-   "name": "Pork Belly- Slab",
-   "description": "For roasting, curing, smoking, or crisping in the pan.",
-   "category": "pork",
-   "price": 13.75,
-   "price_unit": "lb",
-   "avg_weight_lb": 2.0,
-   "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/8452dae5-ab28-4fb1-b924-21e3ace05044.jpg",
-   "url": "https://parkviewfamilyfarm.com/store/product/pork-belly-sliced"
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/8bf9a011-826a-4af5-b8bc-bf1c9ab02acc.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/canadian-bacon"
   },
   {
    "slug": "pork-breakfast-sausage-links",
@@ -362,6 +266,66 @@
    "url": "https://parkviewfamilyfarm.com/store/product/pork-breakfast-sausage-links"
   },
   {
+   "slug": "pork-italian-sausage-links",
+   "name": "Mild Italian Sausage (Links)",
+   "description": "Family-friendly links for pasta, pizza, soup, and grilling.",
+   "category": "pork",
+   "price": 14.25,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.2,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/190c6944-2377-4614-9f81-5be3d92c96a1.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/pork-italian-sausage-links"
+  },
+  {
+   "slug": "pork-italian-sausage-links-hot",
+   "name": "Hot Italian Sausage (Links)",
+   "description": "Spicy links for pasta night, peppers, and the grill.",
+   "category": "pork",
+   "price": 14.25,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.2,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/74222bec-c5f2-41aa-baa9-a05c622ea355.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/pork-italian-sausage-links-hot"
+  },
+  {
+   "slug": "chorizo-sausage-links",
+   "name": "Chorizo Sausage (Links)",
+   "description": "Bold sausage links for tacos, breakfast hash, and rice bowls.",
+   "category": "pork",
+   "price": 15.75,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.2,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/e4fab41f-498d-4304-8708-f8da0457b845.webp",
+   "url": "https://parkviewfamilyfarm.com/store/product/chorizo-sausage-links"
+  },
+  {
+   "slug": "pork-ground",
+   "name": "Ground Pork",
+   "description": "A weeknight staple for meatballs, tacos, sauce, and skillets.",
+   "category": "pork",
+   "price": 12.75,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.0,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/19008437-2365-45e6-ba05-b1c16dd885c7.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/pork-ground"
+  },
+  {
+   "slug": "uncured-pork-hot-dogs",
+   "name": "Uncured Pork Hot Dogs (No Nitrates or Nitrites Added)",
+   "description": "Pork hot dogs for the grill or a quick dinner.",
+   "category": "pork",
+   "price": 17.75,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.28,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/27fcba8a-dcf3-4974-b41b-61d5788bd59b.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/uncured-pork-hot-dogs"
+  },
+  {
    "slug": "pork-chops",
    "name": "Pork Chops",
    "description": "Quick-cooking chops with the flavor people expect from real pork.",
@@ -369,7 +333,7 @@
    "price": 14.75,
    "price_unit": "lb",
    "avg_weight_lb": 1.2,
-   "in_stock": false,
+   "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/583d28dd-6b00-49f5-bb72-9e58d04aedb9.png",
    "url": "https://parkviewfamilyfarm.com/store/product/pork-chops"
   },
@@ -398,40 +362,28 @@
    "url": "https://parkviewfamilyfarm.com/store/product/shoulder-steaks"
   },
   {
-   "slug": "pork-smoked-ham-hocks",
-   "name": "Smoked Ham Hocks",
-   "description": "Smoky depth for beans, greens, soups, and stock.",
+   "slug": "pork-ham-steak",
+   "name": "Ham Steaks (Smoked)",
+   "description": "A fast smoked-ham dinner without buying a whole ham.",
    "category": "pork",
-   "price": 13.25,
+   "price": 16.5,
    "price_unit": "lb",
-   "avg_weight_lb": 1.25,
+   "avg_weight_lb": 2.0,
    "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/09fb5b4d-f44d-4d8a-8cd0-5963469567be.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/pork-smoked-ham-hocks"
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/8ca33b3a-501a-4cd2-bf7e-634b27e645b5.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/pork-ham-steak"
   },
   {
-   "slug": "pork-spare-ribs",
-   "name": "Spare Ribs",
-   "description": "Weekend ribs for slow smoking, roasting, or the grill.",
+   "slug": "pork-butt-roast",
+   "name": "Butt Roast",
+   "description": "Slow-cook it for pulled pork, roasts, and leftovers.",
    "category": "pork",
-   "price": 13.5,
+   "price": 12.75,
    "price_unit": "lb",
-   "avg_weight_lb": 1.25,
-   "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/96abd8d0-69d5-4ce2-833e-c6d36aa847f6.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/pork-spare-ribs"
-  },
-  {
-   "slug": "uncured-pork-hot-dogs",
-   "name": "Uncured Pork Hot Dogs (No Nitrates or Nitrites Added)",
-   "description": "Pork hot dogs for the grill or a quick dinner.",
-   "category": "pork",
-   "price": 17.75,
-   "price_unit": "lb",
-   "avg_weight_lb": 1.28,
+   "avg_weight_lb": 3.0,
    "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/08f2666f-1281-47fb-8d01-1c1d5bb61213.jpg",
-   "url": "https://parkviewfamilyfarm.com/store/product/uncured-pork-hot-dogs"
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/de1d3da3-00f7-4c14-a40d-edd65c594afe.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/pork-butt-roast"
   },
   {
    "slug": "whole-smoked-ham",
@@ -446,16 +398,76 @@
    "url": "https://parkviewfamilyfarm.com/store/product/whole-smoked-ham"
   },
   {
-   "slug": "bone-in-turkey-breast",
-   "name": "Bone-in Turkey Breast",
-   "description": "A smaller roast when you do not need the whole bird.",
-   "category": "turkey",
-   "price": 12.0,
+   "slug": "pork-spare-ribs",
+   "name": "Spare Ribs",
+   "description": "Weekend ribs for slow smoking, roasting, or the grill.",
+   "category": "pork",
+   "price": 13.5,
    "price_unit": "lb",
-   "avg_weight_lb": 8.0,
+   "avg_weight_lb": 1.25,
    "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/091bd123-13a3-4c1d-917e-1a57c7ff4055.jpg",
-   "url": "https://parkviewfamilyfarm.com/store/product/bone-in-turkey-breast"
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/96abd8d0-69d5-4ce2-833e-c6d36aa847f6.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/pork-spare-ribs"
+  },
+  {
+   "slug": "pork-belly-sliced",
+   "name": "Pork Belly Slab",
+   "description": "For roasting, curing, smoking, or crisping in the pan.",
+   "category": "pork",
+   "price": 13.75,
+   "price_unit": "lb",
+   "avg_weight_lb": 2.0,
+   "in_stock": false,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/8452dae5-ab28-4fb1-b924-21e3ace05044.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/pork-belly-sliced"
+  },
+  {
+   "slug": "pork-smoked-ham-hocks",
+   "name": "Smoked Ham Hocks",
+   "description": "Smoky depth for beans, greens, soups, and stock.",
+   "category": "pork",
+   "price": 13.25,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.25,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/09fb5b4d-f44d-4d8a-8cd0-5963469567be.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/pork-smoked-ham-hocks"
+  },
+  {
+   "slug": "fresh-ham-hocks",
+   "name": "Fresh Ham Hocks",
+   "description": "Build deep flavor into beans, soups, greens, and braises.",
+   "category": "pork",
+   "price": 9.75,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.25,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/9bf4260f-e80b-47ff-a3dd-34d9264c726b.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/fresh-ham-hocks"
+  },
+  {
+   "slug": "pasture-raised-pork-bones",
+   "name": "Pasture-Raised Pork Bones",
+   "description": "For stock, ramen, beans, sauces, and slow-simmered meals.",
+   "category": "pork",
+   "price": 3.25,
+   "price_unit": "lb",
+   "avg_weight_lb": 3.5,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/f43f84d8-57d0-4230-a912-0db7b8c035c9.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/pasture-raised-pork-bones"
+  },
+  {
+   "slug": "whole-turkey",
+   "name": "Whole Turkey (Frozen)",
+   "description": "A frozen whole bird for your holiday table.",
+   "category": "turkey",
+   "price": 8.25,
+   "price_unit": "lb",
+   "avg_weight_lb": 17.0,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/01a9bffd-2126-418a-a826-28436eb18779.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/whole-turkey"
   },
   {
    "slug": "spatchcock-turkey",
@@ -470,6 +482,18 @@
    "url": "https://parkviewfamilyfarm.com/store/product/spatchcock-turkey"
   },
   {
+   "slug": "bone-in-turkey-breast",
+   "name": "Bone-in Turkey Breast",
+   "description": "A smaller roast when you do not need the whole bird.",
+   "category": "turkey",
+   "price": 12.0,
+   "price_unit": "lb",
+   "avg_weight_lb": 8.0,
+   "in_stock": false,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/091bd123-13a3-4c1d-917e-1a57c7ff4055.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/bone-in-turkey-breast"
+  },
+  {
    "slug": "turkey-ground",
    "name": "Turkey Ground",
    "description": "Lean ground turkey for burgers, tacos, chili, and bowls.",
@@ -477,9 +501,21 @@
    "price": 16.5,
    "price_unit": "lb",
    "avg_weight_lb": 1.0,
-   "in_stock": false,
+   "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/1074e008-7907-43b7-a4a8-c52dd1c6ab0b.jpg",
    "url": "https://parkviewfamilyfarm.com/store/product/turkey-ground"
+  },
+  {
+   "slug": "turkey-thighs",
+   "name": "Turkey Thighs",
+   "description": "Rich dark meat for braises, roasting, and hearty meals.",
+   "category": "turkey",
+   "price": 10.5,
+   "price_unit": "lb",
+   "avg_weight_lb": 4.0,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/a00b4c50-93f7-4bf7-a8ad-ff346375be15.webp",
+   "url": "https://parkviewfamilyfarm.com/store/product/turkey-thighs"
   },
   {
    "slug": "turkey-legs",
@@ -492,6 +528,18 @@
    "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/3fb7ea70-ef76-48fb-9b4e-a4e526c005bf.jpg",
    "url": "https://parkviewfamilyfarm.com/store/product/turkey-legs"
+  },
+  {
+   "slug": "turkey-wings",
+   "name": "Turkey Wings",
+   "description": "For stock, smoked wings, roasted dinners, and gravy.",
+   "category": "turkey",
+   "price": 9.0,
+   "price_unit": "lb",
+   "avg_weight_lb": 3.0,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/e36638c1-9a29-4a20-aad4-51fb002be0cc.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/turkey-wings"
   },
   {
    "slug": "turkey-necks",
@@ -507,7 +555,7 @@
   },
   {
    "slug": "turkey-stock-bag",
-   "name": "Turkey stock bag",
+   "name": "Turkey Stock Bag",
    "description": "Everything you need to start a richer turkey stock.",
    "category": "turkey",
    "price": 3.25,
@@ -518,42 +566,6 @@
    "url": "https://parkviewfamilyfarm.com/store/product/turkey-stock-bag"
   },
   {
-   "slug": "turkey-thighs",
-   "name": "Turkey Thighs",
-   "description": "Rich dark meat for braises, roasting, and hearty meals.",
-   "category": "turkey",
-   "price": 10.5,
-   "price_unit": "lb",
-   "avg_weight_lb": 4.0,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/a00b4c50-93f7-4bf7-a8ad-ff346375be15.webp",
-   "url": "https://parkviewfamilyfarm.com/store/product/turkey-thighs"
-  },
-  {
-   "slug": "turkey-wings",
-   "name": "Turkey Wings",
-   "description": "For stock, smoked wings, roasted dinners, and gravy.",
-   "category": "turkey",
-   "price": 9.0,
-   "price_unit": "lb",
-   "avg_weight_lb": 3.0,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/e36638c1-9a29-4a20-aad4-51fb002be0cc.jpg",
-   "url": "https://parkviewfamilyfarm.com/store/product/turkey-wings"
-  },
-  {
-   "slug": "whole-turkey",
-   "name": "Whole Turkey (Frozen)",
-   "description": "A frozen whole bird for your holiday table.",
-   "category": "turkey",
-   "price": 8.25,
-   "price_unit": "lb",
-   "avg_weight_lb": 17.0,
-   "in_stock": true,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/01a9bffd-2126-418a-a826-28436eb18779.jpg",
-   "url": "https://parkviewfamilyfarm.com/store/product/whole-turkey"
-  },
-  {
    "slug": "chicken-eggs",
    "name": "Pasture-Raised Corn & Soy Free Eggs \u2014 Dozen",
    "description": "Pasture-raised, corn and soy free eggs, by the dozen.",
@@ -561,33 +573,9 @@
    "price": 8.0,
    "price_unit": "each",
    "avg_weight_lb": null,
-   "in_stock": false,
+   "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/d9a75b5b-0b8c-4024-83fb-05f65f9e1b8b.png",
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-eggs"
-  },
-  {
-   "slug": "lamb-leg-roast",
-   "name": "Lamb -Half Leg Roast",
-   "description": "A tender roast for Sunday dinner or special meals.",
-   "category": "lamb",
-   "price": 10.5,
-   "price_unit": "lb",
-   "avg_weight_lb": 2.0,
-   "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/07bace73-4122-42cc-b724-60a8b8b2ebdb.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/lamb-leg-roast"
-  },
-  {
-   "slug": "lamb-ground",
-   "name": "Lamb Ground",
-   "description": "Easy lamb flavor for burgers, meatballs, bowls, and sauce.",
-   "category": "lamb",
-   "price": 12.5,
-   "price_unit": "lb",
-   "avg_weight_lb": 1.0,
-   "in_stock": false,
-   "image": "https://storage.googleapis.com/grazecart-images-prod/images/bde8be9d-03a4-43a7-8c3a-514a93dd8db8.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/lamb-ground"
   },
   {
    "slug": "lamb-steaks",
@@ -614,6 +602,18 @@
    "url": "https://parkviewfamilyfarm.com/store/product/lamb-rib-chops"
   },
   {
+   "slug": "lamb-leg-roast",
+   "name": "Lamb Half Leg Roast",
+   "description": "A tender roast for Sunday dinner or special meals.",
+   "category": "lamb",
+   "price": 10.5,
+   "price_unit": "lb",
+   "avg_weight_lb": 2.0,
+   "in_stock": false,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/07bace73-4122-42cc-b724-60a8b8b2ebdb.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/lamb-leg-roast"
+  },
+  {
    "slug": "lamb-shanks",
    "name": "Lamb Shanks",
    "description": "The slow-braise cut for rich sauces and fall-apart meat.",
@@ -624,6 +624,18 @@
    "in_stock": false,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/6ba85d20-8b1b-4d08-9b17-2457e2efb884.png",
    "url": "https://parkviewfamilyfarm.com/store/product/lamb-shanks"
+  },
+  {
+   "slug": "lamb-ground",
+   "name": "Lamb Ground",
+   "description": "Easy lamb flavor for burgers, meatballs, bowls, and sauce.",
+   "category": "lamb",
+   "price": 12.5,
+   "price_unit": "lb",
+   "avg_weight_lb": 1.0,
+   "in_stock": false,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/images/bde8be9d-03a4-43a7-8c3a-514a93dd8db8.png",
+   "url": "https://parkviewfamilyfarm.com/store/product/lamb-ground"
   }
  ]
 }
