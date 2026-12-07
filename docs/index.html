@@ -33,8 +33,13 @@
         <strong>Buffalo</strong>
         <span class="zone__when" id="zone-when-buffalo"></span>
       </button>
+      <button class="zone" data-zone="brighton" aria-pressed="false">
+        <strong>Brighton pickup, Sundays</strong>
+        <span class="zone__sub">Order by Saturday 11:59 PM &middot; No minimum &middot; No fee</span>
+        <span class="zone__when" id="zone-when-brighton"></span>
+      </button>
     </div>
-    <p class="fineprint">$100 minimum &middot; $20 delivery fee &middot; free delivery on orders $200+</p>
+    <p class="fineprint" id="zone-fineprint">$100 minimum &middot; $20 delivery fee &middot; free delivery on orders $200+</p>
   </section>
 
   <details class="card starter-picker" id="starter-picker">
@@ -135,7 +140,7 @@
         <strong id="order-total"></strong>
       </div>
       <p id="month-summary" class="month-summary"></p>
-      <div class="meter"><div class="meter__fill" id="meter-fill"></div>
+      <div class="meter" id="order-meter"><div class="meter__fill" id="meter-fill"></div>
         <span class="meter__mark meter__mark--min">$100 min</span>
         <span class="meter__mark meter__mark--free">$200 free delivery</span>
       </div>
@@ -151,7 +156,7 @@
       <p id="howto-oneclick" class="howto-line" hidden></p>
       <ol id="howto-manual">
         <li>Tap each item in your list to open it on our store, then add it to your cart.</li>
-        <li>Check out with your delivery date selected.</li>
+        <li id="howto-checkout">Check out with your delivery date selected.</li>
         <li id="howto-deadline"></li>
       </ol>
       <a id="howto-store-link" class="btn-primary btn-primary--wide" href="https://parkviewfamilyfarm.com/store" target="_blank" rel="noopener">Open the store</a>

@@ -138,7 +138,23 @@ function deliveryDateFor(zone, year, month) {
   if (zone === "rochester") return nthSaturday(year, month, month === 6 ? 2 : 1);
   return nthSaturday(year, month, 3);
 }
+/* Brighton Farmers Market pickup: every Sunday, order by the Saturday
+   before at 11:59 PM. After that cutoff, the following Sunday. */
+function nextBrightonPickup(now) {
+  const delivery = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  delivery.setDate(delivery.getDate() + ((7 - delivery.getDay()) % 7));
+  const cutoffFor = (sunday) => {
+    const d = new Date(sunday);
+    d.setDate(sunday.getDate() - 1);
+    d.setHours(23, 59, 59, 0);
+    return d;
+  };
+  if (cutoffFor(delivery) <= now) delivery.setDate(delivery.getDate() + 7);
+  return { delivery, deadline: cutoffFor(delivery) };
+}
+const ZONES = ["rochester", "buffalo", "brighton"];
 function nextDelivery(zone, now) {
+  if (zone === "brighton") return nextBrightonPickup(now);
   for (let i = 0; i < 14; i++) {
     const probe = new Date(now.getFullYear(), now.getMonth() + i, 1);
     const delivery = deliveryDateFor(zone, probe.getFullYear(), probe.getMonth());
@@ -447,11 +463,19 @@ function orderTotal(lines = planLines) {
 
 function renderZones() {
   const now = new Date();
-  for (const zone of ["rochester", "buffalo"]) {
+  for (const zone of ZONES) {
     const next = nextDelivery(zone, now);
     $(`#zone-when-${zone}`).textContent = next
-      ? `Next: ${fmtShort(next.delivery)} · order by ${fmtShort(next.deadline)}`
+      ? (zone === "brighton"
+          ? `Next: ${fmtShort(next.delivery)}`
+          : `Next: ${fmtShort(next.delivery)} · order by ${fmtShort(next.deadline)}`)
       : "";
+  }
+  const fine = $("#zone-fineprint");
+  if (fine) {
+    fine.textContent = state.zone === "brighton"
+      ? "Pick up any Sunday at the Brighton Farmers Market. No minimum, no fee. Shop the rest of the market while you're there."
+      : "$100 minimum · $20 delivery fee · free delivery on orders $200+";
   }
   $$(".zone").forEach((btn) => {
     btn.setAttribute("aria-pressed", String(btn.dataset.zone === state.zone));
@@ -493,15 +517,28 @@ function renderResults(scroll = false) {
 
   // Delivery header
   const next = nextDelivery(state.zone, new Date());
-  const zoneName = state.zone === "rochester" ? "Rochester" : "Buffalo";
-  $("#results-delivery-head").textContent =
-    `${zoneName} delivery: ${fmtDay(next.delivery)}`;
-  $("#results-delivery-sub").textContent =
-    `Order by ${fmtDay(next.deadline)}, 11:59 PM. We pack your order Friday and it rides out Saturday morning.`;
-  $("#howto-deadline").textContent =
-    `Finish checkout by ${fmtDay(next.deadline)} to make the ${fmtShort(next.delivery)} route.`;
-  $("#howto-oneclick").textContent =
-    `One tap puts your whole list in the cart. Then check out by ${fmtDay(next.deadline)} to make the ${fmtShort(next.delivery)} delivery.`;
+  if (state.zone === "brighton") {
+    $("#results-delivery-head").textContent =
+      `Brighton pickup: ${fmtDay(next.delivery)}`;
+    $("#results-delivery-sub").textContent =
+      `Finish checkout by ${fmtDay(next.deadline)} at 11:59 PM and choose Brighton Farmers Market pickup at checkout.`;
+    $("#howto-deadline").textContent =
+      `Finish checkout by ${fmtDay(next.deadline)} to pick up on ${fmtShort(next.delivery)}.`;
+    $("#howto-oneclick").textContent =
+      `One tap puts your whole list in the cart. Then check out by ${fmtDay(next.deadline)} and choose Brighton Farmers Market pickup.`;
+    $("#howto-checkout").textContent = "Check out and choose Brighton Farmers Market pickup.";
+  } else {
+    const zoneName = state.zone === "rochester" ? "Rochester" : "Buffalo";
+    $("#results-delivery-head").textContent =
+      `${zoneName} delivery: ${fmtDay(next.delivery)}`;
+    $("#results-delivery-sub").textContent =
+      `Order by ${fmtDay(next.deadline)}, 11:59 PM. We pack your order Friday and it rides out Saturday morning.`;
+    $("#howto-deadline").textContent =
+      `Finish checkout by ${fmtDay(next.deadline)} to make the ${fmtShort(next.delivery)} route.`;
+    $("#howto-oneclick").textContent =
+      `One tap puts your whole list in the cart. Then check out by ${fmtDay(next.deadline)} to make the ${fmtShort(next.delivery)} delivery.`;
+    $("#howto-checkout").textContent = "Check out with your delivery date selected.";
+  }
 
   // Sections
   const bySection = new Map();
@@ -609,6 +646,14 @@ function renderTotal() {
   fill.style.width = Math.min(100, (total / 250) * 100) + "%";
   fill.classList.toggle("meter__fill--under", total < 100);
   const status = $("#delivery-status");
+  const meter = $("#order-meter");
+  const pickup = state.zone === "brighton";
+  if (meter) meter.hidden = pickup;
+  status.hidden = pickup;
+  if (pickup) {
+    status.textContent = "";
+    return;
+  }
   if (total >= 200) {
     status.textContent = "You're over $200. Delivery is free.";
     status.className = "delivery-status delivery-status--ok";
@@ -672,7 +717,7 @@ function renderMonthSummary() {
   const list = parts.length > 1
     ? parts.slice(0, -1).join(", ") + " and " + parts[parts.length - 1]
     : parts[0];
-  el.innerHTML = `One delivery covers about ${list} for your family this month.
+  el.innerHTML = `${state.zone === "brighton" ? "This order" : "One delivery"} covers about ${list} for your family this month.
     The meat works out to about <strong>$${plate.toFixed(2)} a plate</strong>.`;
 }
 
@@ -833,7 +878,7 @@ function restore() {
   try {
     const saved = JSON.parse(localStorage.getItem("pvf-planner-v1"));
     if (saved && typeof saved === "object") {
-      Object.assign(state, saved, { freq: { ...DEFAULT_FREQ, ...(saved.freq || {}) } });
+      Object.assign(state, saved, { zone: ZONES.includes(saved.zone) ? saved.zone : "rochester", freq: { ...DEFAULT_FREQ, ...(saved.freq || {}) } });
     }
   } catch (e) { /* ignore */ }
 }

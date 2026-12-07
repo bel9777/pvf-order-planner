@@ -12,7 +12,7 @@ source += `
 globalThis.__test = {
   WEEKS_PER_MONTH, KID_APPETITE, DEFAULT_FREQ, state,
   metaFor, rotationFor, makeLine, buildPlan, linePrice, orderTotal,
-  renderMonthSummary, deliveryDateFor,
+  renderMonthSummary, deliveryDateFor, nextBrightonPickup, nextDelivery,
   setInventory(value) { inventory = value; },
   STARTER_ORDERS, starterList,
   setInventoryUpdatedAt(value) { inventoryUpdatedAt = value; },
@@ -250,4 +250,23 @@ test("2026 delivery-date rules remain unchanged", () => {
   assert.equal(julyRochester.getDate(), 11);
   assert.equal(augustRochester.getDate(), 1);
   assert.equal(augustBuffalo.getDate(), 15);
+});
+
+test("brighton pickup: next Sunday, deadline Saturday 11:59 PM before", () => {
+  const ymd = (d) => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+  const hm = (d) => `${d.getHours()}:${d.getMinutes()}`;
+  // Wed Dec 9 2026 -> Sun Dec 13, deadline Sat Dec 12 23:59
+  let r = planner.nextBrightonPickup(new Date(2026, 11, 9, 12, 0));
+  assert.equal(ymd(r.delivery), "2026-12-13");
+  assert.equal(ymd(r.deadline), "2026-12-12");
+  assert.equal(hm(r.deadline), "23:59");
+  // Sat Dec 12 22:00 -> still Sun Dec 13
+  r = planner.nextBrightonPickup(new Date(2026, 11, 12, 22, 0));
+  assert.equal(ymd(r.delivery), "2026-12-13");
+  // Sun Dec 13 08:00 -> the FOLLOWING Sunday, Dec 20
+  r = planner.nextBrightonPickup(new Date(2026, 11, 13, 8, 0));
+  assert.equal(ymd(r.delivery), "2026-12-20");
+  assert.equal(ymd(r.deadline), "2026-12-19");
+  // dispatch through nextDelivery
+  assert.equal(ymd(planner.nextDelivery("brighton", new Date(2026, 11, 9)).delivery), "2026-12-13");
 });

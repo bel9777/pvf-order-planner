@@ -13,6 +13,19 @@ missing, the daily feed is stale, or the estimate falls below its threshold.
 No new products or fulfillment settings. Phone checks cover both markets,
 returning visitors, the cutoff shown next to checkout, and paused lists.
 
+## brighton-pickup branch (unpushed)
+
+- Local branch `brighton-pickup`, NOT pushed, NOT on main. Adds a third Step 1 option,
+  "Brighton pickup, Sundays" (order by Saturday 11:59 PM, no minimum, no fee).
+- `nextBrightonPickup(now)` in `docs/app.js`: next Sunday, deadline the Saturday before
+  at 11:59 PM; after that cutoff (including any time on Sunday) it returns the following Sunday.
+- For brighton: delivery fine print, the $100/$200 meter and status line, the results
+  header/sub-line and the how-to steps use pickup wording. Meal math and sizing are unchanged.
+- Zone is not read from the URL or embed.js; only the saved localStorage zone, now validated
+  (unknown value falls back to Rochester).
+- Test added in `tests/planner-math.test.mjs`. Run: `node --test tests/planner-math.test.mjs`.
+- Still needs Brian's OK before push (customer-facing).
+
 ## 2026-11-17: prices were null for a week; scraper fixed
 
 - From the 11-11 scrape on, every `price` in `inventory.json` was null: GrazeCart moved
