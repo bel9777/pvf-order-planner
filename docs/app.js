@@ -190,29 +190,47 @@ let planBuilt = false;  // once true, input changes rebuild the plan live
 let starterMode = false;
 let inventoryUpdatedAt;
 
+// Each item is [slug, qty, alternates]. When an item is sold out (eggs run short
+// in winter), the first in-stock alternate [slug, qty] takes its place, so one
+// sold-out item no longer hides the whole starter order.
 const STARTER_ORDERS = [
   { name: "A first order", minimum: 100, items: [
-    ["chicken-whole-bird", 2], ["chicken-eggs", 2], ["pork-smoked-bacon", 1], ["pork-breakfast-sausage-links", 2],
+    ["chicken-whole-bird", 2], ["chicken-eggs", 2, [["pork-ground", 2]]],
+    ["pork-smoked-bacon", 1], ["pork-breakfast-sausage-links", 2],
   ] },
   { name: "A larger order", minimum: 200, items: [
-    ["chicken-whole-bird", 4], ["chicken-eggs", 3], ["pork-smoked-bacon", 2], ["pork-breakfast-sausage-links", 3],
+    ["chicken-whole-bird", 4], ["chicken-eggs", 3, [["pork-ground", 3]]],
+    ["pork-smoked-bacon", 2], ["pork-breakfast-sausage-links", 3],
   ] },
 ];
 const STARTER_NAMES = {
   "chicken-whole-bird": "whole chickens", "chicken-eggs": "dozen eggs",
   "pork-smoked-bacon": "bacon", "pork-breakfast-sausage-links": "breakfast sausage",
+  "pork-ground": "ground pork",
 };
+
+function starterReady(item) {
+  return item?.in_stock && item.price > 0 && !(item.price_unit === "lb" && !(item.avg_weight_lb > 0));
+}
+
+// The [slug, qty] pairs a starter order uses right now, or null.
+function starterItems(order) {
+  const picked = [];
+  for (const [slug, qty, alternates = []] of order.items) {
+    const choice = [[slug, qty], ...alternates].find(([s]) => starterReady(inventory[s]));
+    if (!choice) return null;
+    picked.push(choice);
+  }
+  return picked;
+}
 
 function starterList(order) {
   // Match the daily inventory monitor's 30-hour window before quoting a basket.
   const age = Date.now() - inventoryUpdatedAt;
   if (!Number.isFinite(age) || age > 30 * 3600000 || age < 0) return null;
-  const lines = [];
-  for (const [slug, qty] of order.items) {
-    const item = inventory[slug];
-    if (!item?.in_stock || !(item.price > 0) || (item.price_unit === "lb" && !(item.avg_weight_lb > 0))) return null;
-    lines.push(makeLine(item, qty));
-  }
+  const picked = starterItems(order);
+  if (!picked) return null;
+  const lines = picked.map(([slug, qty]) => makeLine(inventory[slug], qty));
   return orderTotal(lines) >= order.minimum ? lines : null;
 }
 
@@ -222,7 +240,7 @@ function renderStarterOptions() {
   for (const order of STARTER_ORDERS) {
     const card = document.createElement("div");
     card.className = "starter-card";
-    const contents = order.items.map(([slug, qty]) => {
+    const contents = (starterItems(order) || order.items).map(([slug, qty]) => {
       const packs = slug.startsWith("pork-") ? (qty === 1 ? " pack of " : " packs of ") : " ";
       return qty + packs + STARTER_NAMES[slug];
     }).join(", ");

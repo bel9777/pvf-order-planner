@@ -229,3 +229,8 @@ email section, Brighton QR card.
   added 2026-07-04). GrazeCart January override maintenance still manual.
 - Consider a shareable link that encodes the plan (query params) so
   customers can send their list to a spouse.
+
+
+## 2026-12-07: starter orders swap sold-out items
+
+Both starter orders read "unavailable" because eggs sold out. Each starter item can now list alternates; sold-out eggs swap to ground pork (2 packs in the first order, 3 in the larger), and the card lists what is actually in it. Tests now read a frozen stock snapshot, `tests/fixtures/inventory.json` (docs/inventory.json from 2026-11-30, commit 249cab3), so they no longer fail whenever something sells out. 11/11 pass. Note: GitHub runs the "daily ~6:17 AM" scrape hours late (1:45 PM ET on Dec 5 and 6); starter orders hide themselves when stock data is over 30 hours old.

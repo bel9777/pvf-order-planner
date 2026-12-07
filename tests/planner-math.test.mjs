@@ -4,7 +4,9 @@ import test from "node:test";
 import vm from "node:vm";
 
 const APP_PATH = new URL("../docs/app.js", import.meta.url);
-const INVENTORY_PATH = new URL("../docs/inventory.json", import.meta.url);
+// A frozen stock snapshot (docs/inventory.json from 2026-11-30, commit 249cab3), so the meal
+// math tests don't break every time something sells out. The live file changes daily.
+const INVENTORY_PATH = new URL("./fixtures/inventory.json", import.meta.url);
 
 let source = fs.readFileSync(APP_PATH, "utf8");
 source = source.replace(/\ninit\(\)\.catch\([\s\S]*$/m, "\n");
@@ -59,8 +61,16 @@ test("starter baskets quote only complete, priced lists that meet their delivery
     assert.equal(planner.orderTotal(planner.starterList(small)), 117.8);
     assert.equal(planner.orderTotal(planner.starterList(large)), 216.2);
     products["chicken-eggs"].in_stock = false;
-    assert.equal(planner.starterList(small), null);
+    assert.equal(planner.starterList(small), null, "no egg substitute in stock: list unavailable");
+    products["pork-ground"] = { slug: "pork-ground", price: 12.75, in_stock: true, price_unit: "lb", avg_weight_lb: 1 };
+    const swapped = planner.starterList(small);
+    assert.ok(swapped, "sold-out eggs swap to ground pork");
+    assert.ok(swapped.some((l) => l.slug === "pork-ground") && !swapped.some((l) => l.slug === "chicken-eggs"));
+    assert.equal(planner.orderTotal(swapped), 127.3);
+    assert.ok(planner.starterList(large).some((l) => l.slug === "pork-ground"));
     products["chicken-eggs"].in_stock = true;
+    assert.ok(planner.starterList(small).some((l) => l.slug === "chicken-eggs"), "eggs come back when in stock");
+    delete products["pork-ground"];
     products["chicken-whole-bird"].price = 6;
     assert.ok(planner.starterList(small));
     assert.equal(planner.starterList(large), null);
