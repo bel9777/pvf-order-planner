@@ -16,7 +16,7 @@
   mount.dataset.loaded = "1";
   document.body.classList.add("pvf-embedded"); // scope standalone-only styles off
 
-  const stylesheet = BASE + "style.css?v=20261120-starter";
+  const stylesheet = BASE + "style.css?v=20261207-brighton-pickup";
   if (!document.querySelector(`link[href="${stylesheet}"]`)) {
     const link = document.createElement("link");
     link.rel = "stylesheet";
@@ -42,7 +42,7 @@
     mount.appendChild(main);
 
     const script = document.createElement("script");
-    script.src = BASE + "app.js?v=20261120-starter";
+    script.src = BASE + "app.js?v=20261207-brighton-pickup";
     document.body.appendChild(script);
   } catch (e) {
     mount.innerHTML = `<p style="text-align:center;padding:24px;">

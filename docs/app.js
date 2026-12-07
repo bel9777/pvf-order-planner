@@ -229,7 +229,8 @@ function renderStarterOptions() {
     const lines = starterList(order);
     const total = lines ? orderTotal(lines) : 0;
     const estimate = lines
-      ? "About $" + total.toFixed(2) + (total >= 200 ? " · free delivery" : " + $20 delivery")
+      ? "About $" + total.toFixed(2) + (state.zone === "brighton" ? " · Brighton pickup, no fee"
+          : total >= 200 ? " · free delivery" : " + $20 delivery")
       : "This list is unavailable with the current stock and prices.";
     card.innerHTML = `<h3>${order.name}</h3><p>${contents}.</p><strong>${estimate}</strong><br>`;
     const button = document.createElement("button");
@@ -915,6 +916,7 @@ function wire() {
     btn.addEventListener("click", () => {
       state.zone = btn.dataset.zone;
       renderZones();
+      if (starterMode) renderStarterOptions();
       persist();
       if (planBuilt) {
         if (starterMode) renderResults();
