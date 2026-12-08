@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-07T23:51:08Z",
+ "scraped_at": "2026-12-08T21:57:24Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
   "chicken",
@@ -151,14 +151,19 @@
   {
    "slug": "farmer-s-choice-box",
    "name": "Farmer's Choice Box",
-   "description": "-",
-   "category": "freezer-bundles",
+   "description": "At least $240 of our meat for $210",
+   "category": "chicken",
    "price": 210.0,
    "price_unit": "each",
    "avg_weight_lb": null,
    "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/6cf14918-1b95-4084-9724-8b268b6e6f71.png",
-   "url": "https://parkviewfamilyfarm.com/store/product/farmer-s-choice-box"
+   "url": "https://parkviewfamilyfarm.com/store/product/farmer-s-choice-box",
+   "also_in": [
+    "freezer-bundles",
+    "pork",
+    "turkey"
+   ]
   },
   {
    "slug": "ground-pork-bundle",
