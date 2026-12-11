@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-10T00:55:54Z",
+ "scraped_at": "2026-12-11T03:33:06Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
   "chicken",
@@ -482,7 +482,7 @@
    "price": 8.75,
    "price_unit": "lb",
    "avg_weight_lb": 16.5,
-   "in_stock": true,
+   "in_stock": false,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/0060b27d-d895-48ce-b096-225c75dfb1dc.jpg",
    "url": "https://parkviewfamilyfarm.com/store/product/spatchcock-turkey"
   },
@@ -578,7 +578,7 @@
    "price": 8.0,
    "price_unit": "each",
    "avg_weight_lb": null,
-   "in_stock": true,
+   "in_stock": false,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/d9a75b5b-0b8c-4024-83fb-05f65f9e1b8b.png",
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-eggs"
   },
