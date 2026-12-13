@@ -1,7 +1,8 @@
 {
- "scraped_at": "2026-12-12T03:25:13Z",
+ "scraped_at": "2026-12-13T02:01:54Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
+  "gift-cards",
   "chicken",
   "freezer-bundles",
   "pork",
@@ -10,6 +11,42 @@
   "lamb"
  ],
  "products": [
+  {
+   "slug": "25-gift-card",
+   "name": "$25 Gift Card",
+   "description": "",
+   "category": "gift-cards",
+   "price": 25.0,
+   "price_unit": "each",
+   "avg_weight_lb": null,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/parkviewfamilyfarms/images/1797107347_6b1dae933210a.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/25-gift-card"
+  },
+  {
+   "slug": "50-gift-card",
+   "name": "$50 Gift Card",
+   "description": "",
+   "category": "gift-cards",
+   "price": 50.0,
+   "price_unit": "each",
+   "avg_weight_lb": null,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/parkviewfamilyfarms/images/1797107347_6b1dae933e3c6.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/50-gift-card"
+  },
+  {
+   "slug": "100-gift-card",
+   "name": "$100 Gift Card",
+   "description": "",
+   "category": "gift-cards",
+   "price": 100.0,
+   "price_unit": "each",
+   "avg_weight_lb": null,
+   "in_stock": true,
+   "image": "https://storage.googleapis.com/grazecart-images-prod/parkviewfamilyfarms/images/1797107347_6b1dae93dd453.jpg",
+   "url": "https://parkviewfamilyfarm.com/store/product/100-gift-card"
+  },
   {
    "slug": "chicken-whole-bird",
    "name": "Chicken - Whole Bird",
@@ -505,7 +542,7 @@
    "category": "turkey",
    "price": 16.5,
    "price_unit": "lb",
-   "avg_weight_lb": 1.0,
+   "avg_weight_lb": 1.25,
    "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/1074e008-7907-43b7-a4a8-c52dd1c6ab0b.jpg",
    "url": "https://parkviewfamilyfarm.com/store/product/turkey-ground"
