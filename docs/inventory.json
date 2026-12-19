@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-18T16:17:59Z",
+ "scraped_at": "2026-12-19T15:29:11Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
   "gift-cards",
@@ -163,7 +163,7 @@
    "price": 9.44,
    "price_unit": "lb",
    "avg_weight_lb": 36.0,
-   "in_stock": true,
+   "in_stock": false,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/99b51cf3-00fc-4add-b253-b244ac828d30.png",
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-cuts-bundle",
    "also_in": [
