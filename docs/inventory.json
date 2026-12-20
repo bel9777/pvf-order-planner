@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-19T15:29:11Z",
+ "scraped_at": "2026-12-20T15:42:08Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
   "gift-cards",
@@ -555,7 +555,7 @@
    "price": 10.5,
    "price_unit": "lb",
    "avg_weight_lb": 4.0,
-   "in_stock": true,
+   "in_stock": false,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/a00b4c50-93f7-4bf7-a8ad-ff346375be15.webp",
    "url": "https://parkviewfamilyfarm.com/store/product/turkey-thighs"
   },
