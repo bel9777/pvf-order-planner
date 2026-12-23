@@ -138,8 +138,13 @@ function deliveryDateFor(zone, year, month) {
   if (zone === "rochester") return nthSaturday(year, month, month === 6 ? 2 : 1);
   return nthSaturday(year, month, 3);
 }
-/* Brighton Farmers Market pickup: every Sunday, order by the Saturday
-   before at 11:59 PM. After that cutoff, the following Sunday. */
+/* Sundays with no Brighton market ("YYYY-M-D"). Mirrors GrazeCart schedule 18
+   and the delivery map's CLOSED_SUNDAYS; change all three together. */
+const CLOSED_SUNDAYS = ["2026-12-27", "2027-3-28"];
+const isClosedSunday = (d) =>
+  CLOSED_SUNDAYS.includes(`${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`);
+/* Brighton Farmers Market pickup: every open Sunday, order by the Saturday
+   before at 11:59 PM. After that cutoff, the following open Sunday. */
 function nextBrightonPickup(now) {
   const delivery = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   delivery.setDate(delivery.getDate() + ((7 - delivery.getDay()) % 7));
@@ -149,7 +154,7 @@ function nextBrightonPickup(now) {
     d.setHours(23, 59, 59, 0);
     return d;
   };
-  if (cutoffFor(delivery) <= now) delivery.setDate(delivery.getDate() + 7);
+  while (cutoffFor(delivery) <= now || isClosedSunday(delivery)) delivery.setDate(delivery.getDate() + 7);
   return { delivery, deadline: cutoffFor(delivery) };
 }
 const ZONES = ["rochester", "buffalo", "brighton"];

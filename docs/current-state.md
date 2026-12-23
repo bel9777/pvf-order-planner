@@ -2,6 +2,13 @@
 
 Updated: 2026-11-20
 
+## 2026-12-23: Brighton pickup skips closed Sundays
+
+- `CLOSED_SUNDAYS` in `docs/app.js` lists Sundays with no market: Dec 27, 2026 and
+  Mar 28, 2027. The planner had shown Dec 27 while the store started at Jan 3.
+- The dates are not read from GrazeCart. A new closure goes in GrazeCart schedule 18,
+  the delivery map and here, all three together.
+
 ## 2026-11-20: route links and starter shopping lists
 
 The embedded and standalone planner accept `?zone=buffalo` or

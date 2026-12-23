@@ -42,7 +42,7 @@
     mount.appendChild(main);
 
     const script = document.createElement("script");
-    script.src = BASE + "app.js?v=20261207-starter-swap";
+    script.src = BASE + "app.js?v=20261223-closed-sundays";
     document.body.appendChild(script);
   } catch (e) {
     mount.innerHTML = `<p style="text-align:center;padding:24px;">
