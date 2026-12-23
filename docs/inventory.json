@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-22T17:34:32Z",
+ "scraped_at": "2026-12-23T17:23:46Z",
  "source": "https://parkviewfamilyfarm.com",
  "categories": [
   "gift-cards",
@@ -163,7 +163,7 @@
    "price": 9.44,
    "price_unit": "lb",
    "avg_weight_lb": 36.0,
-   "in_stock": false,
+   "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/99b51cf3-00fc-4add-b253-b244ac828d30.png",
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-cuts-bundle",
    "also_in": [
@@ -267,7 +267,7 @@
    "price": 16.75,
    "price_unit": "lb",
    "avg_weight_lb": 0.7,
-   "in_stock": false,
+   "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/aa67ccef-7a88-4d98-bf57-bef1ea769937.webp",
    "url": "https://parkviewfamilyfarm.com/store/product/jowl-bacon"
   },
@@ -315,7 +315,7 @@
    "price": 14.25,
    "price_unit": "lb",
    "avg_weight_lb": 1.2,
-   "in_stock": false,
+   "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/190c6944-2377-4614-9f81-5be3d92c96a1.png",
    "url": "https://parkviewfamilyfarm.com/store/product/pork-italian-sausage-links"
   },
@@ -447,7 +447,7 @@
    "price": 13.5,
    "price_unit": "lb",
    "avg_weight_lb": 1.25,
-   "in_stock": false,
+   "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/96abd8d0-69d5-4ce2-833e-c6d36aa847f6.png",
    "url": "https://parkviewfamilyfarm.com/store/product/pork-spare-ribs"
   },
@@ -615,7 +615,7 @@
    "price": 8.0,
    "price_unit": "each",
    "avg_weight_lb": null,
-   "in_stock": false,
+   "in_stock": true,
    "image": "https://storage.googleapis.com/grazecart-images-prod/images/d9a75b5b-0b8c-4024-83fb-05f65f9e1b8b.png",
    "url": "https://parkviewfamilyfarm.com/store/product/chicken-eggs"
   },
